@@ -16,11 +16,24 @@
   "engines": {
     "vscode": "^1.85.0"
   },
-  "categories": ["Other"],
-  "keywords": ["log", "logviewer", "filter", "error", "warning", "ci", "debug"],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "log",
+    "logviewer",
+    "filter",
+    "error",
+    "warning",
+    "ci",
+    "debug"
+  ],
   "activationEvents": [],
   "main": "./dist/extension.js",
-  "galleryBanner": { "color": "#1E2433", "theme": "dark" },
+  "galleryBanner": {
+    "color": "#1E2433",
+    "theme": "dark"
+  },
   "scripts": {
     "vscode:prepublish": "npm run bundle",
     "compile": "tsc -p ./",
@@ -32,14 +45,38 @@
   },
   "contributes": {
     "commands": [
-      { "command": "loglens-plus.filterFile", "title": "LogLens: Filter Current Log File" },
-      { "command": "loglens-plus.summarize", "title": "LogLens: Summarize Log File" },
-      { "command": "loglens-plus.exportFiltered", "title": "LogLens: Export Filtered Log (Pro)" },
-      { "command": "loglens-plus.collapseRepeats", "title": "LogLens: Collapse Repeated Lines (Pro)" },
-      { "command": "loglens-plus.openPurchasePage", "title": "LogLens: Buy Pro License" },
-      { "command": "loglens-plus.activateLicense", "title": "LogLens: Activate License Key" },
-      { "command": "loglens-plus.deactivateLicense", "title": "LogLens: Deactivate License Key" },
-      { "command": "loglens-plus.showLicenseStatus", "title": "LogLens: Show License Status" }
+      {
+        "command": "loglens-plus.filterFile",
+        "title": "LogLens: Filter Current Log File"
+      },
+      {
+        "command": "loglens-plus.summarize",
+        "title": "LogLens: Summarize Log File"
+      },
+      {
+        "command": "loglens-plus.exportFiltered",
+        "title": "LogLens: Export Filtered Log (Pro)"
+      },
+      {
+        "command": "loglens-plus.collapseRepeats",
+        "title": "LogLens: Collapse Repeated Lines (Pro)"
+      },
+      {
+        "command": "loglens-plus.openPurchasePage",
+        "title": "LogLens: Buy Pro License"
+      },
+      {
+        "command": "loglens-plus.activateLicense",
+        "title": "LogLens: Activate License Key"
+      },
+      {
+        "command": "loglens-plus.deactivateLicense",
+        "title": "LogLens: Deactivate License Key"
+      },
+      {
+        "command": "loglens-plus.showLicenseStatus",
+        "title": "LogLens: Show License Status"
+      }
     ],
     "configuration": {
       "title": "LogLens",
@@ -53,6 +90,11 @@
           "type": "string",
           "default": "if1tYpujNzYInFWZQK0_xg==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
+        },
+        "loglens-plus.allAccessProductId": {
+          "type": "string",
+          "default": "",
+          "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
     }

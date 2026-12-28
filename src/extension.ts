@@ -16,7 +16,9 @@ export function activate(context: vscode.ExtensionContext): void {
       store: (key, value) => context.secrets.store(key, value),
       delete: (key) => context.secrets.delete(key),
     },
-    () => vscode.workspace.getConfiguration("loglens-plus").get<string>("gumroadProductId", "")
+    () => vscode.workspace.getConfiguration("loglens-plus").get<string>("gumroadProductId", ""),
+    fetch,
+    () => vscode.workspace.getConfiguration("loglens-plus").get<string>("allAccessProductId", "")
   );
 
   const statusBar = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 100);
