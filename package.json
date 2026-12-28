@@ -46,12 +46,12 @@
       "properties": {
         "loglens-plus.purchaseUrl": {
           "type": "string",
-          "default": "",
+          "default": "https://tabulane.gumroad.com/l/loglens-pro",
           "description": "URL of the Gumroad product page. Set this before publishing."
         },
         "loglens-plus.gumroadProductId": {
           "type": "string",
-          "default": "",
+          "default": "if1tYpujNzYInFWZQK0_xg==",
           "description": "Gumroad product_id from the License key block on the product Content tab."
         }
       }
