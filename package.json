@@ -2,7 +2,7 @@
   "name": "loglens-plus",
   "displayName": "LogLens - Log Filter, Summary & Exporter",
   "description": "Filter logs by level and text, summarize counts and export filtered logs locally in VS Code. Pro unlocks export and repeat collapsing.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tabulane",
   "license": "MIT",
   "repository": {
@@ -93,7 +93,7 @@
         },
         "loglens-plus.allAccessProductId": {
           "type": "string",
-          "default": "",
+          "default": "GAvZUdcqLS-XBgHiMd9l8A==",
           "description": "Gumroad product_id of the Tabulane All-Access subscription product. Keys from that product also activate Pro."
         }
       }
